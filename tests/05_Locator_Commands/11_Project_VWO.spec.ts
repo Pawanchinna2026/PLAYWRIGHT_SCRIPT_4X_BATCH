@@ -16,7 +16,7 @@ test('Verify the error message in the wingify', async ({ page }) => {
    // Assertion to check the error message text
     //await expect(errorMessage).toContainText("Your email, password, IP address or location did not match");
    
-   // await page.pause();
+   await page.pause();
   
 });
 
